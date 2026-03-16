@@ -1,0 +1,61 @@
+{
+  "users": [
+    {
+      "name": "abi",
+      "email": "abi@",
+      "password": "123",
+      "role": "admin",
+      "id": 1
+    },
+    {
+      "name": "Abijith",
+      "email": "Abhijith@gmail.com",
+      "password": "123",
+      "role": "student",
+      "id": 2
+    },
+    {
+      "name": "Abi",
+      "email": "Abhi@",
+      "password": "123",
+      "role": "student",
+      "id": 3
+    },
+    {
+      "name": "Abiiii",
+      "email": "Abhii@",
+      "password": "123",
+      "role": "student",
+      "id": 4
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "C++",
+      "duration": "4 weeks"
+    },
+    {
+      "title": "Java",
+      "duration": "5 Weeks",
+      "id": 2
+    },
+    {
+      "title": "Python",
+      "duration": "7 weeks",
+      "id": 3
+    }
+  ],
+  "enrollments": [
+    {
+      "userid": 1,
+      "courseid": 1,
+      "id": 1
+    },
+    {
+      "userid": 1,
+      "courseid": 2,
+      "id": 2
+    }
+  ]
+}
